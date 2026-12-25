@@ -1,7 +1,7 @@
-# Hi, I'm Avi 👋
+# Hi, I'm Abhishek 👋
 
 **Systems Administrator** focused on reliable hybrid infrastructure, automation, security hardening and day-to-day system administration.
-Relocating to Australia in February 2027 and targeting sysadmin / infrastructure roles in **Perth, WA** (AWST).
+Relocating to Australia in March 2027 and targeting sysadmin / infrastructure roles in **Perth, WA** (AWST).
 
 I have about 1.5 years of hands-on IT and sysadmin experience, plus a background in Electronics & Communication Engineering. I use this profile to document labs, scripts and runbooks as I build them.
 
