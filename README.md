@@ -23,5 +23,5 @@ I have about 1.5 years of hands-on IT and sysadmin experience, plus a background
 
 ## Connect
 
-📍 India → Perth, WA (Feb 2027)
+📍 India → Perth, WA (Mar 2027)
 💼 [LinkedIn](https://www.linkedin.com/in/abhishekk10)
